@@ -1,6 +1,6 @@
-**shell Script**
+*Shell Script*
 
-steps:
+***Steps:***
 
 - Create repo in Github
 - Clone repo in local laptop
