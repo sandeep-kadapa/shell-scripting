@@ -2,6 +2,6 @@
 
 Movies=("POKIRI" "ATHADU" "KHALEJA")
 
-echo "First Movie is $0"
-echo "Second Movie is $1"
-echo "All Movies are $@"
+echo "First Movie is $Movies[0]"
+echo "Second Movie is $MOVIES[1]"
+echo "All Movies are $Movies[@]"
