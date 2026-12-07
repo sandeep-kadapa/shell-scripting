@@ -1,6 +1,8 @@
 #!/bin/bash
 
-if [$1 -le 10]
+Number=$1
+
+if [$1 -lt 10]
 then
     echo "Given number $1 is less than 10"
 else
