@@ -2,7 +2,7 @@
 
 USER=$(id -u)
 TIMESTAMP=$(date +%F-%H-%M)
-SCRIPTNAME=$(echo $0 | cut -d '-' -f2 -f3)
+SCRIPTNAME=$(echo $0 | cut -d '-' -f 2,3)
 LOGFILE=/tmp/logs/$SCRIPTNAME-$TIMESTAMP.log
 R=$(echo -e "\e[31m")
 G=$(echo -e "\e[32m")
