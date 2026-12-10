@@ -30,6 +30,12 @@ fi
 
 for i in $@
 do
-    dnf install $i -y &>>$LOGFILE
-    VALIDATE $? "Installing $i"
+    dnf list installed $i
+    if [ $? -eq 0 ]
+    then
+        echo "$i is installed..$Y Skipping $N" 
+    else
+        dnf install $i -y &>>$LOGFILE
+        VALIDATE $? "Installing $i"
+    fi
 done
