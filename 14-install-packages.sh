@@ -15,7 +15,7 @@ VALIDATE() {
         echo "$2 is $R Failed $N"
         exit 1
     else
-        echo "$2 is $G Installed $N"
+        echo "$2 is $G Succeed $N"
     fi
 }
 
@@ -23,12 +23,14 @@ VALIDATE() {
 if [ $USER -ne 0 ]
 then
     echo "Please run this script with sudo access"
+    exit 1
 else
     echo "Script Running"
 fi
 
+mkdir -p /tmp/logs
 
-for i in $@
+for i in "$@"
 do
     dnf list installed $i
     if [ $? -eq 0 ]
