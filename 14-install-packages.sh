@@ -32,8 +32,7 @@ mkdir -p /tmp/logs
 
 for i in "$@"
 do
-    dnf list installed $i
-    if [ $? -eq 0 ]
+    if rpm -q $i &>>$LOGFILE
     then
         echo "$i is installed..$Y Skipping $N" 
     else
