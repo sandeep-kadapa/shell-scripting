@@ -2,9 +2,10 @@
 
 
 echo "Starting installation"
-STATUS=$(ls /etc | $?)
+STATUS=$(ls /etc)
+EXIT_STATUS=$($STATUS | $?)
 
-if [ $STATUS -eq 0 ]
+if [ $EXIT_STATUS -eq 0 ]
 then
     echo "Command Success"
     Exit 0
