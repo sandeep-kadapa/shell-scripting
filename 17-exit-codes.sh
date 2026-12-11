@@ -2,10 +2,9 @@
 
 
 echo "Starting installation"
+STATUS=$($?)
 
 ls /etc
-
-STATUS=$($?)
 
 if [ $STATUS -eq 0 ]
 then
