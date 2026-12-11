@@ -1,0 +1,14 @@
+#!/bin/bash
+
+
+echo "Starting installation"
+STATUS=$(ls /etc | $?)
+
+if [ $STATUS -eq 0 ]
+then
+    echo "Command Success"
+    Exit 0
+else
+    echo "Command Failed"
+    Exit 1
+fi
