@@ -2,15 +2,16 @@
 
 
 echo "Starting installation"
-STATUS=$($?)
 
 ls /etc
+
+STATUS=$?
 
 if [ $STATUS -eq 0 ]
 then
     echo "Command Success"
-    Exit 0
+    exit 0
 else
     echo "Command Failed"
-    Exit 1
+    exit 1
 fi
