@@ -12,7 +12,7 @@ echo " Script Started "
 
 app_name=Expense
 dir_path="/tmp/$app_name-devops"
-applog="/tmp/$dir_path/$app_name.log"
+applog="/$dir_path/$app_name.log"
 
 # Create app directory
 
