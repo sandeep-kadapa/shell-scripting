@@ -22,7 +22,7 @@ echo "App Directory Created"
 
 # Create App Log
 
-touch /tmp/$dir_path/$app_name.log
+touch /$dir_path/$app_name.log
 
 echo "Info: Application deployment started" &>> $applog
 
