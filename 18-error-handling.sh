@@ -4,7 +4,7 @@ set -Eeuo pipefail    # Bash strict mode with error handling
 
 # Error handling
 
-trap 'status=$? ; echo " $R $BASH_COMMAND fails at $LINENO , with exit status of $status $N " ; $status ' ERR
+trap 'status=$? ; echo " $R $BASH_COMMAND fails at $LINENO , with exit status of $status $N " ' ERR
 
 echo " Script Started "
 
