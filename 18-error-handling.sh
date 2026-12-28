@@ -28,13 +28,13 @@ echo "App Directory Created"
 
 touch /$dir_path/$app_name.log
 
-echo "Info: Application deployment started" &>> $applog
+echo "Error: Sample deployment error" &>> $applog
 
 # Check Application logs
 
 check_log () {
 
-    cat $applog | grep -i info
+    cat $applog | grep -i error
 
 }
 
