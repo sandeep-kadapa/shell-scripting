@@ -4,7 +4,7 @@ set -Eeuo pipefail    # Bash strict mode with error handling
 
 # Error handling
 
-trap 'status=$? ; echo " $R $BASH_COMMAND fails at $LINENO , with exit status of $status $N " ' ERR
+trap 'status=$? ; echo " $R $BASH_COMMAND fails at $LINENO , with exit status of $status $N " ; $status ' ERR
 
 echo " Script Started "
 
@@ -34,7 +34,7 @@ echo "Error: Sample deployment error" &>> $applog
 
 check_log () {
 
-    cat $applog | grep -i error
+    cat $applog | grep -i sandeep
 
 }
 
