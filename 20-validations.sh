@@ -20,10 +20,10 @@ then
     echo "Error: Please pass the input"
     exit 1
 else
+    application="$1"
     echo "Input validated $application"
 fi
 
-application="$1"
 
 validate () {
 
