@@ -34,7 +34,7 @@ echo "Info: Application deployment started" &>> $applog
 
 check_log () {
 
-    cat $applog | grep -i error
+    cat $applog | grep -i info
 
 }
 
