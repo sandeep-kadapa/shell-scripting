@@ -26,7 +26,7 @@ mkdir -p /tmp/$application
 
 echo "$application directory created"
 
-Validate "curl"
-validate "unzip"
+Validate curl
+validate unzip
 
 echo "All Validations Passed"
