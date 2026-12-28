@@ -22,6 +22,8 @@ echo "App Directory Created"
 
 # Create App Log
 
+touch /tmp/$dir_path/$app_name.log
+
 echo "Info: Application deployment started" &>> $applog
 
 # Check Application logs
