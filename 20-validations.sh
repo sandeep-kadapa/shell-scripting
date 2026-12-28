@@ -2,7 +2,7 @@
 
 set -Eeuo pipefail
 
-application=$1
+application="$1"
 
 # Error Handling
 
