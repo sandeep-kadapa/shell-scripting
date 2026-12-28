@@ -4,7 +4,7 @@ set -Eeuo pipefail    # Bash strict mode with error handling
 
 # Error handling
 
-trap 'status=$? ; echo " $BASH_COMMAND fails at $LINENO , with exit status of $status " ' ERR
+trap 'status=$? ; echo " $R $BASH_COMMAND fails at $LINENO , with exit status of $status $N " ' ERR
 
 echo " Script Started "
 
@@ -13,6 +13,10 @@ echo " Script Started "
 app_name=Expense
 dir_path="/tmp/$app_name-devops"
 applog="/$dir_path/$app_name.log"
+R=$(echo -e "\e[31m")
+G=$(echo -e "\e[32m")
+Y=$(echo -e "\e[33m")
+N=$(echo -e "\e[0")
 
 # Create app directory
 
